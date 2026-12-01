@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إتمام الطلب | KickZone</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111112">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/checkout.css">
+</head>
+<body class="co">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 9.5h19M6 15h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l9.5 9.5-8 8z"/><circle cx="7.5" cy="8" r="1.4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12.5H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+</svg>
+
+<header class="co-head">
+  <div class="co-wrap co-head-in">
+    <a href="index.html" class="co-logo" aria-label="KICKZONE الرئيسية"><b>KICKZONE</b><small>MORE THAN SNEAKERS</small></a>
+    <span class="co-secure"><svg class="kz-ic"><use href="#i-lock"/></svg>دفع آمن</span>
+  </div>
+</header>
+
+<main class="co-wrap" id="coMain">
+  <nav class="co-steps" aria-label="مراحل الطلب">
+    <a href="index.html">السلة</a><i></i><span class="is-on">البيانات والدفع</span><i></i><span id="coStepDone">تأكيد الطلب</span>
+  </nav>
+
+  <div class="co-grid" id="coGrid">
+    <form class="co-form" id="coForm" novalidate>
+      <section class="co-box">
+        <h2><span>1</span>بيانات التواصل</h2>
+        <div class="co-row">
+          <label class="co-f"><span>الاسم بالكامل *</span><input id="fName" autocomplete="name" required></label>
+          <label class="co-f"><span>رقم الموبايل *</span><input id="fPhone" type="tel" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx" autocomplete="tel" required></label>
+        </div>
+        <label class="co-f"><span>البريد الإلكتروني (اختياري)</span><input id="fEmail" type="email" dir="ltr" autocomplete="email"></label>
+      </section>
+
+      <section class="co-box">
+        <h2><span>2</span>عنوان التوصيل</h2>
+        <div class="co-row">
+          <label class="co-f"><span>المحافظة *</span>
+            <select id="fGov" required>
+              <option value="">اختر المحافظة</option>
+              <option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>القليوبية</option>
+              <option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option>
+              <option>البحيرة</option><option>كفر الشيخ</option><option>دمياط</option><option>بورسعيد</option>
+              <option>الإسماعيلية</option><option>السويس</option><option>الفيوم</option><option>بني سويف</option>
+              <option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option>
+              <option>الأقصر</option><option>أسوان</option><option>البحر الأحمر</option><option>مطروح</option>
+              <option>الوادي الجديد</option><option>شمال سيناء</option><option>جنوب سيناء</option>
+            </select>
+          </label>
+          <label class="co-f"><span>المدينة / المنطقة *</span><input id="fCity" required></label>
+        </div>
+        <label class="co-f"><span>العنوان بالتفصيل *</span><input id="fAddr" placeholder="الشارع، رقم العمارة، الدور، الشقة" required></label>
+        <label class="co-f"><span>ملاحظات للمندوب (اختياري)</span><textarea id="fNote" rows="2" placeholder="مثلاً: علامة مميزة أو وقت مناسب للتوصيل"></textarea></label>
+      </section>
+
+      <section class="co-box">
+        <h2><span>3</span>طريقة الشحن</h2>
+        <div class="co-opts" id="coShipOpts">
+          <label class="co-opt"><input type="radio" name="ship" value="std" checked>
+            <svg class="kz-ic"><use href="#i-truck"/></svg>
+            <span><b>شحن عادي</b><small>خلال 2 إلى 4 أيام عمل</small></span>
+            <em class="kz-num" data-ship="std"></em></label>
+          <label class="co-opt"><input type="radio" name="ship" value="exp">
+            <svg class="kz-ic"><use href="#i-truck"/></svg>
+            <span><b>شحن سريع</b><small>خلال 24 ساعة (القاهرة والجيزة)</small></span>
+            <em class="kz-num" data-ship="exp"></em></label>
+        </div>
+      </section>
+
+      <section class="co-box">
+        <h2><span>4</span>طريقة الدفع</h2>
+        <div class="co-opts" id="coPayOpts">
+          <label class="co-opt"><input type="radio" name="pay" value="cod" checked>
+            <svg class="kz-ic"><use href="#i-cash"/></svg>
+            <span><b>الدفع عند الاستلام</b><small>ادفع كاش للمندوب وقت الاستلام</small></span></label>
+          <label class="co-opt"><input type="radio" name="pay" value="card">
+            <svg class="kz-ic"><use href="#i-card"/></svg>
+            <span><b>بطاقة بنكية</b><small>Visa · Mastercard · Meeza</small></span>
+            <span class="co-brands"><i>VISA</i><i>MC</i><i>meeza</i></span></label>
+          <div class="co-sub" data-for="card" hidden>
+            <p class="co-demo">الدفع بالبطاقة غير مفعّل في النسخة التجريبية من المتجر. اختر الدفع عند الاستلام لإتمام الطلب.</p>
+            <label class="co-f"><span>رقم البطاقة</span><input dir="ltr" placeholder="•••• •••• •••• ••••" disabled></label>
+            <div class="co-row">
+              <label class="co-f"><span>تاريخ الانتهاء</span><input dir="ltr" placeholder="MM / YY" disabled></label>
+              <label class="co-f"><span>CVV</span><input dir="ltr" placeholder="•••" disabled></label>
+            </div>
+          </div>
+          <label class="co-opt"><input type="radio" name="pay" value="wallet">
+            <svg class="kz-ic"><use href="#i-phone"/></svg>
+            <span><b>محفظة إلكترونية / InstaPay</b><small>فودافون كاش، اتصالات كاش، أورانج كاش، InstaPay</small></span></label>
+          <div class="co-sub" data-for="wallet" hidden>
+            <p class="co-demo">الدفع بالمحفظة غير مفعّل في النسخة التجريبية من المتجر. اختر الدفع عند الاستلام لإتمام الطلب.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="co-err" id="coErr" role="alert"></p>
+      <button class="kz-btn kz-btn-red co-submit" id="coSubmit" type="submit"><svg class="kz-ic"><use href="#i-lock"/></svg>تأكيد الطلب · <span class="kz-num" id="coBtnTotal"></span></button>
+      <p class="co-note">بالضغط على تأكيد الطلب أنت توافق على سياسة الاستبدال والاسترجاع خلال 14 يوم.</p>
+    </form>
+
+    <aside class="co-sum" aria-label="ملخص الطلب">
+      <div class="co-box co-sticky">
+        <h2>ملخص الطلب <small class="kz-num" id="coCount"></small></h2>
+        <div class="co-items" id="coItems"></div>
+        <form class="co-coupon" id="coCoupon">
+          <svg class="kz-ic"><use href="#i-tag"/></svg>
+          <input id="coCode" placeholder="كود الخصم" dir="ltr" aria-label="كود الخصم">
+          <button type="submit">تطبيق</button>
+        </form>
+        <p class="co-cmsg" id="coCmsg"></p>
+        <dl class="co-lines">
+          <div><dt>المجموع الفرعي</dt><dd class="kz-num" id="coSub"></dd></div>
+          <div id="coDiscRow" hidden><dt>الخصم <small id="coDiscCode"></small></dt><dd class="kz-num co-green" id="coDisc"></dd></div>
+          <div><dt>الشحن</dt><dd class="kz-num" id="coShip"></dd></div>
+          <div class="co-total"><dt>الإجمالي</dt><dd class="kz-num" id="coTotal"></dd></div>
+        </dl>
+        <ul class="co-trust">
+          <li><svg class="kz-ic"><use href="#i-check"/></svg>منتجات أصلية 100%</li>
+          <li><svg class="kz-ic"><use href="#i-check"/></svg>استبدال واسترجاع خلال 14 يوم</li>
+          <li><svg class="kz-ic"><use href="#i-check"/></svg>افتح الشحنة وعاين قبل الدفع</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="co-empty" id="coEmpty" hidden>
+    <svg class="kz-ic"><use href="#i-bag"/></svg>
+    <h2>سلة التسوق فارغة</h2>
+    <p>أضف منتجات للسلة الأول وبعدين ارجع هنا لإتمام الطلب.</p>
+    <a href="index.html#best" class="kz-btn">تسوق الآن</a>
+  </section>
+
+  <section class="co-done" id="coDone" hidden>
+    <div class="co-done-ic"><svg class="kz-ic"><use href="#i-check"/></svg></div>
+    <h2>تم استلام طلبك بنجاح!</h2>
+    <p>رقم الطلب <b class="kz-num" id="coOrderNo"></b></p>
+    <p id="coDoneMsg"></p>
+    <div class="co-box co-done-sum" id="coDoneSum"></div>
+    <a href="index.html" class="kz-btn kz-btn-red">متابعة التسوق<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+    <p class="co-note">نسخة تجريبية: الطلب ده للعرض فقط ومش بيتبعت لأي جهة.</p>
+  </section>
+</main>
+
+<script src="assets/js/catalog.js"></script>
+<script src="assets/js/checkout.js"></script>
+</body>
+</html>
