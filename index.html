@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>KickZone Sneaker Store</title>
+<meta name="description" content="KICKZONE: أحذية أصلية من Nike وAdidas وJordan وNew Balance. شحن مجاني فوق 1,500 جنيه، إرجاع واستبدال خلال 14 يوم، والدفع عند الاستلام.">
+<meta name="theme-color" content="#111112">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.7 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.8 1.3-1.7 2.9-2.8 4.9-2.8 3.4 0 5.7 3.4 4.4 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5l3.5 3.6V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8"/><path d="M3 3v5h5"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.7-2 2.5-5 2.5"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S10.5 3.5 8 4.5 9 8 12 8zM12 8s1.5-4.5 4-3.5S15 8 12 8z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path class="kz-ic-f" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.9 6.9l1.5-2.3L21 15.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" class="kz-ic-f"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path class="kz-ic-f" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.1v3.2a7.6 7.6 0 0 1-4.3-1.4v6.4c0 3.6-2.6 6.2-6.1 6.2A6 6 0 0 1 4.5 15.4c0-3.6 3-6.4 6.9-6v3.3c-1.9-.4-3.6.9-3.6 2.7a2.9 2.9 0 0 0 5.7.7V3z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path class="kz-ic-f" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path class="kz-ic-f" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path class="kz-ic-f" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.4 13.4 0 0 1-5.2-4.6c-.6-.8-1.3-2.1-1.3-3.4s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.2 1.6 2a8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1 .6.3c.1.2.1.8-.1 1.6z"/></symbol>
+</svg>
+
+<!-- top bar -->
+<div class="kz-top kz-band">
+  <div class="kz-wrap">
+    <span><svg class="kz-ic"><use href="#i-truck"/></svg>شحن مجاني للطلبات فوق <b class="kz-num">1,500</b> جنيه</span>
+    <span class="kz-hide-s"><svg class="kz-ic"><use href="#i-return"/></svg>إرجاع واستبدال سهل خلال 14 يوم</span>
+    <span class="kz-hide-s"><svg class="kz-ic"><use href="#i-shield"/></svg>منتجات أصلية 100%</span>
+  </div>
+</div>
+
+<!-- header -->
+<header class="kz-head kz-band" id="kzHead">
+  <div class="kz-wrap kz-head-row">
+    <button class="kz-act kz-burger" id="kzBurger" aria-label="القائمة"><svg class="kz-ic"><use href="#i-menu"/></svg></button>
+    <a href="#" class="kz-logo" aria-label="KICKZONE الرئيسية">
+      <svg class="kz-logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 3h10l7 11 7-11h10L25 20l12 17H27l-7-11-7 11H3l12-17z" fill="#0d0d0d"/><path d="M22.5 17.5 32 3h5L25 20z" fill="#e10600"/></svg>
+      <span class="kz-en"><b>KICKZONE</b><small>MORE THAN SNEAKERS</small></span>
+    </a>
+    <nav class="kz-nav" aria-label="القائمة الرئيسية">
+      <a href="#" class="is-on">الرئيسية</a>
+      <a href="#best">رجالي</a>
+      <a href="#best">نسائي</a>
+      <a href="#cats">أطفال</a>
+      <a href="#brands">العلامات التجارية</a>
+      <a href="#offers" class="kz-hot">العروض</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="kz-search" id="kzSearch" role="search">
+      <svg class="kz-ic"><use href="#i-search"/></svg>
+      <input type="search" id="kzQ" placeholder="ابحث عن منتجك المفضل..." autocomplete="off" aria-label="بحث">
+      <div class="kz-sugg" id="kzSugg" hidden></div>
+    </div>
+    <div class="kz-acts">
+      <button class="kz-act kz-act-search" id="kzSearchBtn" aria-label="بحث"><svg class="kz-ic"><use href="#i-search"/></svg></button>
+      <button class="kz-act" id="kzFavBtn" aria-label="المفضلة"><svg class="kz-ic"><use href="#i-heart"/></svg><span class="kz-badge" id="kzFavN" hidden>0</span></button>
+      <a class="kz-act kz-act-user" href="#" aria-label="حسابي"><svg class="kz-ic"><use href="#i-user"/></svg></a>
+      <button class="kz-act" id="kzCartBtn" aria-label="سلة التسوق"><svg class="kz-ic"><use href="#i-bag"/></svg><span class="kz-badge" id="kzCartN" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- hero slider -->
+<section class="kz-hero" id="kzHero" aria-roledescription="carousel" aria-label="أبرز العروض">
+  <div class="kz-slides" id="kzSlides">
+    <article class="kz-slide" aria-label="1 من 3">
+      <div class="kz-slide-img">
+        <img src="assets/img/hero-1.webp" alt="حذاء Air Jordan 1 High باللون الأحمر والأبيض" fetchpriority="high">
+        <div class="kz-tag"><b>Air Jordan 1 High</b><span>Gym Red</span><em class="kz-num">6,900 جنيه</em></div>
+      </div>
+      <div class="kz-slide-txt">
+        <div class="kz-kicker"><i></i>أسلوبك .. بلا حدود</div>
+        <h1 class="kz-h1">أحذية أصلية<br>لعالم أكثر تميزاً</h1>
+        <p class="kz-lead">اكتشف أحدث الإصدارات من أشهر العلامات التجارية بجودة أصلية وتصاميم استثنائية.</p>
+        <a href="#best" class="kz-btn">تسوق الآن<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+    <article class="kz-slide kz-slide--dark" aria-label="2 من 3">
+      <div class="kz-slide-img"><img src="assets/img/hero-2.webp" alt="حذاء Nike جري أحمر" loading="lazy"></div>
+      <div class="kz-slide-txt">
+        <div class="kz-kicker"><i></i>عروض الموسم</div>
+        <h2 class="kz-h1">خصم حتى <span class="kz-big kz-en">50%</span></h2>
+        <p class="kz-lead">على مجموعة مختارة من أحذية الجري واللايف ستايل. الكميات محدودة.</p>
+        <a href="#offers" class="kz-btn kz-btn-red">تسوق العروض<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+    <article class="kz-slide kz-slide--dark" aria-label="3 من 3">
+      <div class="kz-slide-img"><img src="assets/img/hero-3.webp" alt="حذاء Nike رمادي في الشارع" loading="lazy"></div>
+      <div class="kz-slide-txt">
+        <div class="kz-kicker"><i></i>وصل حديثاً</div>
+        <h2 class="kz-h1">مجموعة Nike<br>الجديدة</h2>
+        <p class="kz-lead">أداء أعلى وأناقة أكبر في كل خطوة. مقاسات من 39 إلى 46.</p>
+        <a href="#new" class="kz-btn kz-btn-white">اكتشف المجموعة<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+  </div>
+  <div class="kz-hero-ui">
+    <div class="kz-count"><button class="kz-arw" id="kzPrev" aria-label="السابق"><svg class="kz-ic" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button><b id="kzCur">01</b><small>/ 03</small><button class="kz-arw" id="kzNext" aria-label="التالي"><svg class="kz-ic"><use href="#i-arrow"/></svg></button></div>
+    <div class="kz-dots" id="kzDots"></div>
+  </div>
+  <div class="kz-progress" id="kzProg"></div>
+</section>
+
+<!-- categories -->
+<section class="kz-band kz-sec" id="cats" style="padding-bottom:0">
+  <div class="kz-wrap">
+    <div class="kz-cats" id="kzCats"></div>
+  </div>
+</section>
+
+<!-- brand banners -->
+<section class="kz-band kz-sec" style="padding-bottom:0">
+  <div class="kz-wrap kz-banners">
+    <a href="#new" class="kz-bnr kz-bnr--dark kz-rv">
+      <div class="kz-bnr-txt">
+        <span class="kz-brandmark kz-en">NIKE</span>
+        <h3>مجموعة Nike الجديدة</h3>
+        <p>أداء أعلى .. أناقة أكبر</p>
+        <span class="kz-btn kz-btn-white kz-btn-sm">تسوق الآن<svg class="kz-ic"><use href="#i-arrow"/></svg></span>
+      </div>
+      <div class="kz-bnr-media"><img src="assets/img/banner-nike.webp" alt="حذاء Nike Air Force 1 أسود" loading="lazy"></div>
+    </a>
+    <a href="#best" class="kz-bnr kz-bnr--dark kz-rv">
+      <div class="kz-bnr-txt">
+        <span class="kz-brandmark kz-en">adidas</span>
+        <h3>تصاميم تعبر عنك</h3>
+        <p>مجموعة Adidas الأصلية</p>
+        <span class="kz-btn kz-btn-white kz-btn-sm">اكتشف الآن<svg class="kz-ic"><use href="#i-arrow"/></svg></span>
+      </div>
+      <div class="kz-bnr-media"><img src="assets/img/banner-adidas.webp" alt="حذاء Adidas رمادي" loading="lazy"></div>
+    </a>
+  </div>
+</section>
+
+<!-- best sellers -->
+<section class="kz-band kz-sec" id="best">
+  <div class="kz-wrap">
+    <div class="kz-shead">
+      <div><h2>الأكثر مبيعاً</h2><p>منتجاتنا الأكثر رواجاً هذا الشهر</p></div>
+      <div class="kz-tabs" id="kzTabs" role="tablist">
+        <button class="is-on" data-f="all" role="tab">الكل</button>
+        <button data-f="رجالي" role="tab">رجالي</button>
+        <button data-f="نسائي" role="tab">نسائي</button>
+        <button data-f="sale" role="tab">عليها خصم</button>
+      </div>
+    </div>
+    <div class="kz-grid" id="kzBest"></div>
+  </div>
+</section>
+
+<!-- promo -->
+<section class="kz-band" id="offers">
+  <div class="kz-wrap">
+    <div class="kz-promo kz-rv">
+      <div class="kz-promo-txt">
+        <h2>خصم حتى</h2>
+        <span class="kz-big">50%</span>
+        <p>على مجموعة مختارة. العرض ينتهي خلال:</p>
+        <div class="kz-timer" id="kzTimer" aria-live="off">
+          <div><b data-t="d">00</b><small>يوم</small></div>
+          <div><b data-t="h">00</b><small>ساعة</small></div>
+          <div><b data-t="m">00</b><small>دقيقة</small></div>
+          <div><b data-t="s">00</b><small>ثانية</small></div>
+        </div>
+        <a href="#best" class="kz-btn kz-btn-red" data-filter="sale">تسوق العروض<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="kz-promo-media"><img src="assets/img/promo.webp" alt="حذاء Nike بألوان متدرجة" loading="lazy"></div>
+      <div class="kz-motto"><i></i>MOVE<br>DIFFERENT</div>
+    </div>
+  </div>
+</section>
+
+<!-- new arrivals -->
+<section class="kz-band kz-sec" id="new">
+  <div class="kz-wrap">
+    <div class="kz-shead">
+      <div><h2>وصل حديثاً</h2><p>أحدث الإصدارات من أشهر العلامات التجارية</p></div>
+      <div class="kz-shead-ctl">
+        <a href="#" class="kz-link" style="margin-inline-end:8px">عرض الكل<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+        <button class="kz-sq" data-rail="1" aria-label="السابق"><svg class="kz-ic" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+        <button class="kz-sq" data-rail="-1" aria-label="التالي"><svg class="kz-ic"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="kz-rail" id="kzNew" tabindex="0" aria-label="منتجات وصلت حديثاً"></div>
+  </div>
+</section>
+
+<!-- perks -->
+<section class="kz-band" style="padding-bottom:clamp(40px,6vw,72px)">
+  <div class="kz-wrap kz-perks kz-rv">
+    <div class="kz-perk"><svg class="kz-ic"><use href="#i-headset"/></svg><b>خدمة عملاء</b><span>متاحة 7 أيام في الأسبوع</span></div>
+    <div class="kz-perk"><svg class="kz-ic"><use href="#i-card"/></svg><b>طرق دفع متعددة</b><span>كاش، فيزا، محافظ إلكترونية</span></div>
+    <div class="kz-perk"><svg class="kz-ic"><use href="#i-shield"/></svg><b>منتجات أصلية 100%</b><span>مضمونة الجودة</span></div>
+    <div class="kz-perk"><svg class="kz-ic"><use href="#i-return"/></svg><b>إرجاع واستبدال سهل</b><span>خلال 14 يوم</span></div>
+    <div class="kz-perk"><svg class="kz-ic"><use href="#i-truck"/></svg><b>شحن سريع</b><span>لكل محافظات مصر</span></div>
+  </div>
+</section>
+
+<!-- brands -->
+<section class="kz-brands" id="brands" aria-label="العلامات التجارية">
+  <div class="kz-brands-track" id="kzBrands"></div>
+</section>
+
+<!-- newsletter -->
+<section class="kz-news kz-band" style="margin-top:clamp(40px,6vw,72px)">
+  <div class="kz-wrap">
+    <div class="kz-news-txt">
+      <h2>اشترك في نشرتنا البريدية</h2>
+      <p>احصل على أحدث العروض والإصدارات الجديدة أول بأول، وخصم 10% على أول طلب.</p>
+      <form class="kz-nform" id="kzNews" novalidate>
+        <input type="email" id="kzEmail" placeholder="أدخل بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
+        <button class="kz-btn kz-btn-red" type="submit">اشتراك</button>
+      </form>
+      <div class="kz-nmsg" id="kzNmsg" role="status"></div>
+    </div>
+    <div class="kz-news-media"><img src="assets/img/newsletter.webp" alt="" loading="lazy"></div>
+  </div>
+</section>
+</main>
+
+<!-- footer -->
+<footer class="kz-foot kz-band" id="contact">
+  <div class="kz-wrap">
+    <div class="kz-foot-grid">
+      <div>
+        <a href="#" class="kz-logo" aria-label="KICKZONE">
+          <svg class="kz-logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 3h10l7 11 7-11h10L25 20l12 17H27l-7-11-7 11H3l12-17z" fill="#0d0d0d"/><path d="M22.5 17.5 32 3h5L25 20z" fill="#e10600"/></svg>
+          <span class="kz-en"><b>KICKZONE</b><small>MORE THAN SNEAKERS</small></span>
+        </a>
+        <p>في KICKZONE نؤمن أن كل خطوة تحكي قصة. نوفر لك أفضل الأحذية الأصلية من أشهر العلامات التجارية حول العالم.</p>
+        <div class="kz-social">
+          <a href="#" aria-label="Instagram"><svg class="kz-ic"><use href="#i-ig"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg class="kz-ic"><use href="#i-tt"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="kz-ic"><use href="#i-fb"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="kz-ic"><use href="#i-yt"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul><li><a href="#">الرئيسية</a></li><li><a href="#offers">العروض</a></li><li><a href="#brands">العلامات التجارية</a></li><li><a href="#best">رجالي</a></li><li><a href="#best">نسائي</a></li><li><a href="#cats">أطفال</a></li></ul>
+      </div>
+      <div>
+        <h4>خدمة العملاء</h4>
+        <ul><li><a href="#">تتبع الطلب</a></li><li><a href="#">سياسة الإرجاع</a></li><li><a href="#">دليل المقاسات</a></li><li><a href="#">الأسئلة الشائعة</a></li><li><a href="#">الشروط والأحكام</a></li></ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><svg class="kz-ic"><use href="#i-phone"/></svg><a href="tel:+201123456789" class="kz-num" dir="ltr">+20 112 345 6789</a></li>
+          <li><svg class="kz-ic"><use href="#i-mail"/></svg><a href="mailto:info@kickzone.com" class="kz-en">info@kickzone.com</a></li>
+          <li><svg class="kz-ic"><use href="#i-pin"/></svg>القاهرة، مصر</li>
+        </ul>
+        <div class="kz-pay"><span>VISA</span><span>Mastercard</span><span>فودافون كاش</span><span>InstaPay</span><span>كاش</span></div>
+      </div>
+    </div>
+    <div class="kz-copy">
+      <span>© <span id="kzYear">2026</span> KICKZONE. جميع الحقوق محفوظة.</span>
+      <span>أكثر من مجرد أحذية .. أسلوب حياة</span>
+      <span class="kz-credit">الصور من <a href="https://unsplash.com">Unsplash</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- cart drawer -->
+<div class="kz-ovl" id="kzOvl"></div>
+<aside class="kz-drawer" id="kzCart" aria-label="سلة التسوق" aria-hidden="true">
+  <div class="kz-dhead"><h3>سلة التسوق <span class="kz-num" id="kzCartCnt"></span></h3><button class="kz-x" data-close aria-label="إغلاق"><svg class="kz-ic"><use href="#i-x"/></svg></button></div>
+  <div class="kz-ship" id="kzShip"></div>
+  <div class="kz-items" id="kzItems"></div>
+  <div class="kz-dfoot" id="kzDfoot">
+    <div class="kz-sum"><span>الإجمالي</span><span class="kz-num" id="kzTotal">0 جنيه</span></div>
+    <a href="#" class="kz-btn kz-btn-red">إتمام الطلب<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+  </div>
+</aside>
+
+<!-- mobile menu -->
+<aside class="kz-drawer kz-drawer--menu" id="kzMenu" aria-label="القائمة" aria-hidden="true">
+  <div class="kz-dhead"><h3>القائمة</h3><button class="kz-x" data-close aria-label="إغلاق"><svg class="kz-ic"><use href="#i-x"/></svg></button></div>
+  <nav class="kz-mnav">
+    <a href="#">الرئيسية<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#best">رجالي<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#best">نسائي<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#cats">أطفال<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#brands">العلامات التجارية<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#offers" style="color:var(--red)">العروض<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#">حسابي<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+    <a href="#contact">تواصل معنا<svg class="kz-ic"><use href="#i-chev"/></svg></a>
+  </nav>
+</aside>
+
+<!-- quick view -->
+<dialog class="kz-modal" id="kzQV" aria-label="عرض سريع"></dialog>
+
+<div class="kz-toast" id="kzToast" role="status"><svg class="kz-ic"><use href="#i-check"/></svg><span></span></div>
+<a class="kz-wa" href="https://wa.me/201123456789" aria-label="تواصل عبر واتساب"><svg class="kz-ic"><use href="#i-wa"/></svg></a>
+<button class="kz-totop" id="kzTop" aria-label="للأعلى"><svg class="kz-ic"><use href="#i-arrow"/></svg></button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
